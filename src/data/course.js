@@ -1,0 +1,1 @@
+export const moduleData={id:1,title:'Fundamentos React',lessons:[{id:1,title:'Introducción a React',duration:'90 min',objectives:['Comprender React','Componentes','Props']}]} ;

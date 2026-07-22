@@ -1,0 +1,1 @@
+import React from 'react';export default function Layout({children}){return <div className='min-h-screen bg-slate-100'><header className='bg-slate-900 text-white p-4 text-xl font-bold'>React Pro LMS</header><main className='max-w-5xl mx-auto p-6'>{children}</main></div>}

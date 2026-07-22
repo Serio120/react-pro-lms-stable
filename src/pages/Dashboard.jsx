@@ -1,0 +1,1 @@
+import React from 'react';import {Link} from 'react-router-dom';import Layout from '../components/Layout';export default function Dashboard(){return <Layout><h1 className='text-3xl font-bold mb-4'>Curso React Pro</h1><div className='bg-white p-6 rounded shadow'><p>Progreso: 20%</p><Link className='text-blue-600' to='/module/1'>Entrar al Módulo 1</Link></div></Layout>}
